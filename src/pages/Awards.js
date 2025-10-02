@@ -74,6 +74,14 @@ function Awards() {
       image: "",
       category: "교내"
     },
+    {
+      id: 10,
+      title: "최우수상",
+      organization: "2025 K-TECH 아이디어 챌린지",
+      date: "2025년 9월",
+      image: "",
+      category: "교외"
+    },
   ];
 
   const [selectedImage, setSelectedImage] = useState(null);

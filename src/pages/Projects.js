@@ -16,7 +16,7 @@ function Projects() {
     {
       id: 2,
       title: "K-Tech 경진대회",
-      period: "2025년 7-8월",
+      period: "2025년 7-9월",
       description: "Flutter를 이용해 통학버스 앱을 개발하고 K-Tech 경진대회에 참가했습니다. 사용자 맞춤 UI와 노선도 기능을 구현했습니다.",
       technologies: ["Flutter", "supabase", "VS CODE"],
       role: "프론트엔드 개발자",
