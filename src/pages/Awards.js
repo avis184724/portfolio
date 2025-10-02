@@ -76,7 +76,7 @@ function Awards() {
     },
     {
       id: 10,
-      title: "최우수상",
+      title: "최우수상 (고용노동부 장관상)",
       organization: "2025 K-TECH 아이디어 챌린지",
       date: "2025년 9월",
       image: "",
